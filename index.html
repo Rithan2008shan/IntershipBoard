@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore internship opportunities by title, company, and domain.">
+  <title>Responsive Internship Board</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <p class="eyebrow">CAREER • LEARNING • GROWTH</p>
+      <h1>Internship Board</h1>
+      <p>Find your next learning opportunity</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-panel" aria-labelledby="explore-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR NEXT STEP STARTS HERE</p>
+          <h2 id="explore-heading">Explore Internships</h2>
+        </div>
+        <p class="helper-text">Search opportunities that match your interests.</p>
+      </div>
+
+      <div class="filters">
+        <div class="form-group">
+          <label for="searchInput">Search internship</label>
+          <input id="searchInput" type="search" placeholder="Search title or company" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label for="domainFilter">Select domain</label>
+          <select id="domainFilter">
+            <option value="all">All domains</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="Data Science">Data Science</option>
+          </select>
+        </div>
+        <button id="resetButton" class="reset-button" type="button">Reset filters</button>
+      </div>
+      <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="listings-section" aria-label="Internship listings">
+      <div id="internshipList" class="internship-grid" aria-live="polite"></div>
+      <p id="emptyMessage" class="message" hidden>No internships found. Try a different search or domain.</p>
+      <div id="errorMessage" class="message error-message" role="alert" hidden>
+        <p>Something went wrong while displaying the internships.</p>
+        <button id="retryButton" type="button">Try again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Internship Board. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>
